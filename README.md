@@ -17,7 +17,7 @@ Appka o zeměpisu. Mapa světa, všechno o každém státu a témata jako řeky,
 ## 📱 Co v ní je
 
 - 🗺️ **Mapa** – posouvej a přibližuj svět, uprostřed se ukáže název státu. Přepínač vrstev zapne **realistickou mapu** (satelitní fotka Země). Tlačítko 🛰️ otevře Google Maps.
-- 📖 **Státy** – všech 197 států s hledáním. U každého hlavní město, obyvatelé, rozloha, jazyk, pozdrav, 3 největší města, nejvyšší hora, měna, časové pásmo, na které straně se jezdí, předvolba, koncovka webu, rekordy, jídlo, památky a sousedé.
+- 📖 **Státy** – všech 197 států s hledáním. U každého hlavní město, obyvatelé, rozloha, jazyk, pozdrav, 3 největší města podle obyvatel i podle rozlohy, nejvyšší hora, měna, časové pásmo, na které straně se jezdí, předvolba, koncovka webu, rekordy, jídlo, památky a sousedé.
 - 🧭 **Explore** – hlavní města, největší města, jazyky, měny, časová pásma, předvolby, koncovky webů, světové rekordy, hory, pohoří, sopky, oceány, moře, řeky, jezera, vodopády, kontinenty, ostrovy, poloostrovy a pouště. Každá položka má svoje info a státy, kterých se týká.
 - 🔎 **Rejstřík** – státy, hlavní města, kontinenty a oceány od A do Z s hledáním.
 - ⚙️ **Nastavení** – jazyk: English, Čeština, Español.
@@ -28,6 +28,7 @@ Appka o zeměpisu. Mapa světa, všechno o každém státu a témata jako řeky,
 - Názvy, jazyky, sousedé, měny, předvolby: [mledoze/countries](https://github.com/mledoze/countries) (ODbL 1.0)
 - Časová pásma: IANA tz database (public domain)
 - Satelitní fotka Země: NASA Blue Marble (public domain)
+- Rozlohy měst: [Wikidata](https://www.wikidata.org/) (CC0)
 - Vlajky: [flagcdn.com](https://flagcdn.com/) (public domain)
 - Písmo Nunito (SIL Open Font License), ikony Google Material Icons (Apache 2.0)
 - Skutečná mapa se otevírá v aplikaci Google Maps. Mapová data © Google.
