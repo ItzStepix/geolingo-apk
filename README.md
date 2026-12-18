@@ -1,4 +1,4 @@
-# 🌍 GeoLingo – zeměpis do kapsy (Android)
+# 🌍 Geoma – zeměpis do kapsy (Android)
 
 Appka o zeměpisu. Mapa světa, všechno o každém státu a témata jako řeky, moře, hory nebo měny. V angličtině, češtině a španělštině.
 
@@ -10,7 +10,7 @@ Appka o zeměpisu. Mapa světa, všechno o každém státu a témata jako řeky,
 
 **[Stáhnout nejnovější APK](https://github.com/ItzStepix/geolingo-apk/releases/latest)** (Android 7.0 a novější)
 
-1. Na telefonu stáhni `geolingo.apk`.
+1. Na telefonu stáhni `geoma.apk`.
 2. Otevři ho. Když se Android zeptá, povol *Instalace neznámých aplikací*.
 3. Hotovo, appka funguje i bez internetu (jen Google Maps potřebují internet).
 
